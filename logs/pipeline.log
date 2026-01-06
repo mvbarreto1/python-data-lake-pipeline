@@ -1,0 +1,6 @@
+2026-01-05 20:47:18,967 - INFO - Início do pipeline
+2026-01-05 20:47:18,969 - INFO - Pastas criadas com sucesso
+2026-01-05 20:47:18,976 - INFO - Arquivo CSV lido com sucesso
+2026-01-05 20:47:18,977 - INFO - Transformação aplicada (idade >= 30)
+2026-01-05 20:47:19,071 - INFO - Arquivos Parquet salvos localmente
+2026-01-05 20:47:19,071 - INFO - Pipeline finalizado com sucesso
